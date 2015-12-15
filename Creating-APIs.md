@@ -11,3 +11,4 @@ More reading:
 
 1. [Roots of the REST/SOAP Debate](http://www.prescod.net/rest/rest_vs_soap_overview/)
 2. [A Web API Design Methodology](http://www.infoq.com/articles/web-api-design-methodology)
+3. [Beginners guide to creating a REST API](http://www.andrewhavens.com/posts/20/beginners-guide-to-creating-a-rest-api/)
